@@ -1,13 +1,13 @@
 <h1 align="center">
-  <a href="https://raw.githubusercontent.com/OllieKnight31/cinetic/media/cinetic-v3-launch.mp4">
-    <img src="https://raw.githubusercontent.com/OllieKnight31/cinetic/media/cinetic-v3-launch.gif" alt="Cinetic v3 · Motion design for coding agents. A wall of moving pictures folds into the Cinetic mark." width="752">
+  <a href="https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.mp4">
+    <img src="https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif" alt="Cinetic v3 · Motion design for coding agents. A wall of moving pictures folds into the Cinetic mark." width="752">
   </a>
 </h1>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/OllieKnight31/cinetic/media/cinetic-v3-launch.mp4"><b>Watch with sound</b></a> · 60 seconds · 1080p60 ·
-  <a href="https://github.com/OllieKnight31/cinetic/blob/media/cinetic-v3-launch.en.vtt">Captions</a> ·
-  <a href="https://github.com/OllieKnight31/cinetic/blob/media/cinetic-v3-launch.credits.md">Credits</a>
+  <a href="https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.mp4"><b>Watch with sound</b></a> · 60 seconds · 1080p60 ·
+  <a href="https://github.com/Leonxlnx/cinetic/blob/media/cinetic-v3-launch.en.vtt">Captions</a> ·
+  <a href="https://github.com/Leonxlnx/cinetic/blob/media/cinetic-v3-launch.credits.md">Credits</a>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@ Choose one installation method. For the standalone skill, run this in your termi
 npx skills add Leonxlnx/cinetic --skill cinetic-studio
 ```
 
-Or copy [`skills/cinetic-studio`](skills/cinetic-studio) into your agent’s skills directory. The [v3 download](https://github.com/OllieKnight31/cinetic/releases/tag/v3.0.0) contains the same folder as a ZIP and a `.skill` file. Pick one. Keep the folder name and contents intact.
+Or copy [`skills/cinetic-studio`](skills/cinetic-studio) into your agent’s skills directory. The [v3 download](https://github.com/Leonxlnx/cinetic/releases/tag/v3.0.0) contains the same folder as a ZIP and a `.skill` file. Pick one. Keep the folder name and contents intact.
 
 ### Codex and Claude Code plugins
 

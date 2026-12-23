@@ -12,7 +12,7 @@ Versions 0.1.0 to 0.5.0 were development versions, and 1.0.0-beta was the first 
 
 **Cinetic v3 brings motion design to coding agents.** Start with a brief. Studio helps the agent plan a sequence, animate the artwork, time it to music and check the export. You get a movie and an editable project.
 
-[Watch the one-minute launch film](https://raw.githubusercontent.com/OllieKnight31/cinetic/media/cinetic-v3-launch.mp4) · [Film credits](https://github.com/OllieKnight31/cinetic/blob/media/cinetic-v3-launch.credits.md) · [Guide](https://github.com/OllieKnight31/cinetic/tree/v3.0.0/skills/cinetic-studio)
+[Watch the one-minute launch film](https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.mp4) · [Film credits](https://github.com/Leonxlnx/cinetic/blob/media/cinetic-v3-launch.credits.md) · [Guide](https://github.com/OllieKnight31/cinetic/tree/v3.0.0/skills/cinetic-studio)
 
 At 00:46, one word in the code changes the ink from cobalt to coral. [Try the same edit](https://github.com/OllieKnight31/cinetic/tree/v3.0.0/examples/jump) with three ink palettes. [Explore the timing](https://github.com/OllieKnight31/cinetic/tree/v3.0.0/examples/launch) with the edit map and sound cues from the film.
 
@@ -430,7 +430,7 @@ First published as v1.0.0 on 2026-09-28 and renamed 1.0.0-beta on 2026-10-18, wh
 
 cinetic is an agent skill that has your coding agent direct, score and render short films from code: launch films and teasers, product and feature videos, looping feature animations, logo stings, UI walkthroughs and social cut-downs. One beat grid in `timeline.ts` drives the picture, the soundtrack and the QA scripts, and a film counts as done only after its render has been measured and reviewed.
 
-Install it with the skills CLI (`npx skills add Leonxlnx/cinetic`), or in Claude Code with `/plugin marketplace add Leonxlnx/cinetic` followed by `/plugin install cinetic@cinetic`. To install by hand, download `cinetic.skill` from the [release page](https://github.com/OllieKnight31/cinetic/releases/tag/v1.0.0-beta) (a zip whose top folder is `cinetic/`; the four demo films are attached next to it) and unzip it into `~/.claude/skills/`.
+Install it with the skills CLI (`npx skills add Leonxlnx/cinetic`), or in Claude Code with `/plugin marketplace add Leonxlnx/cinetic` followed by `/plugin install cinetic@cinetic`. To install by hand, download `cinetic.skill` from the [release page](https://github.com/Leonxlnx/cinetic/releases/tag/v1.0.0-beta) (a zip whose top folder is `cinetic/`; the four demo films are attached next to it) and unzip it into `~/.claude/skills/`.
 
 Changes since 0.5.0 are listed under Added and Changed below. The rule and check changes come from the fifth evaluation round, which tested 0.5.0 against the same agent working without cinetic but with the official Remotion agent skills. In that round the cinetic runs met 54 of 56 written expectations (96%) against 41 of 56 (73%), won 2 of 4 blind comparisons with a neutral judge, and won 4 of 4 with a second blind judge applying the house style guide (the hard bans). The neutral judge's remaining craft points, such as quiet stretches, end cards without a descriptor and a loud sound on a still frame, fed the new rules. The plugin manifests, the license and CI were added for the public release. 1.0.0-beta itself has not been through a separate blind round; see the [evaluation](https://github.com/OllieKnight31/cinetic/blob/main/docs/evaluation.md) for the method and every round.
 

@@ -1,6 +1,6 @@
 # Make the word jump
 
-In the [Cinetic v3 film](https://raw.githubusercontent.com/OllieKnight31/cinetic/media/cinetic-v3-launch.mp4), an underline bends under the weight of the last word. Watch the dot on the **j**. It leaves the page a moment after the letters, follows a higher arc and brings down a sheet of ink.
+In the [Cinetic v3 film](https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.mp4), an underline bends under the weight of the last word. Watch the dot on the **j**. It leaves the page a moment after the letters, follows a higher arc and brings down a sheet of ink.
 
 At 00:46, the editor changes one word. Try that edit in [ink.py](ink.py).
 

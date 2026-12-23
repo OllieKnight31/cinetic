@@ -1,6 +1,6 @@
 # Inside the Cinetic v3 launch film
 
-[Watch with sound](https://raw.githubusercontent.com/OllieKnight31/cinetic/media/cinetic-v3-launch.mp4) · [Change the ink](../jump) · [English captions](https://github.com/OllieKnight31/cinetic/blob/media/cinetic-v3-launch.en.vtt) · [Credits](https://github.com/OllieKnight31/cinetic/blob/media/cinetic-v3-launch.credits.md)
+[Watch with sound](https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.mp4) · [Change the ink](../jump) · [English captions](https://github.com/Leonxlnx/cinetic/blob/media/cinetic-v3-launch.en.vtt) · [Credits](https://github.com/Leonxlnx/cinetic/blob/media/cinetic-v3-launch.credits.md)
 
 Watch the last zero in **1,200** at 00:27. It stays behind when the other digits leave. The zero becomes the **O** in *Or an explainer*, then the rim of the Sun as the Moon crosses it. Three scenes share a single shape.
 
@@ -29,7 +29,7 @@ Open `out/timing/index.html` and play it once. Halfway through, can you tell a l
 
 ## Inspect the delivered frames
 
-Save the [60-second MP4](https://github.com/OllieKnight31/cinetic/releases/download/v3.0.0/cinetic-v3-launch.mp4) as `cinetic-v3-launch.mp4` in the repository root. With [the tools installed](../../README.md#rendering-locally), run the command below and open `out/review/index.html`. Keep the movie in place so the review can play it.
+Save the [60-second MP4](https://github.com/Leonxlnx/cinetic/releases/download/v3.0.0/cinetic-v3-launch.mp4) as `cinetic-v3-launch.mp4` in the repository root. With [the tools installed](../../README.md#rendering-locally), run the command below and open `out/review/index.html`. Keep the movie in place so the review can play it.
 
 ```sh
 python skills/cinetic-studio/scripts/review.py cinetic-v3-launch.mp4 --fps 60 --seconds 60 --size 1920x1080 --web --strict-cadence --launch --edit examples/launch/edit.json --cues examples/launch/contact.json --frame 214 850 1192 1665 2425 2550 2798 3479 --radius 4 --html --out out/review
